@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { GitBranch, Link, Download, ArrowRight } from 'lucide-react'
+import { GitBranch, Link, ArrowRight } from 'lucide-react'
 
 const titles = ['Software Engineering Student','Full-Stack Developer','AI & Machine Learning Enthusiast']
 
@@ -30,11 +30,10 @@ export default function Hero() {
         </p>
         <div className="hero-actions">
           <a href="#projects" className="btn btn-primary" onClick={e=>{e.preventDefault();document.getElementById('projects')?.scrollIntoView({behavior:'smooth'})}}>View My Projects <ArrowRight size={18}/></a>
-          <a href="/cv.pdf" className="btn btn-outline" download><Download size={18}/> Download CV</a>
         </div>
         <div className="hero-socials">
-          <a href="https://GitBranch.com/" target="_blank" rel="noreferrer" aria-label="GitBranch"><GitBranch size={22}/></a>
-          <a href="https://Link.com/" target="_blank" rel="noreferrer" aria-label="Link"><Link size={22}/></a>
+          <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub"><GitBranch size={22}/></a>
+          <a href="https://linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Link size={22}/></a>
         </div>
       </div>
       <div className="hero-image">
